@@ -25,3 +25,9 @@ pnpm-debug.log*
 
 .wrangler/
 worker-configuration.d.ts
+
+# Cloudflare build e estado local
+.cloudflare/
+
+# Backups
+*.bak
