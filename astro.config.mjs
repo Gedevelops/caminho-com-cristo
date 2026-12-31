@@ -14,8 +14,13 @@ const isDev = process.argv.includes('dev');
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://example.com',
-  integrations: [mdx(), sitemap(), react(), markdoc(), keystatic()],
+  site: 'https://caminho-com-cristo.ge-develops.workers.dev',
+  integrations: [
+    mdx(),
+    sitemap(),
+    markdoc(),
+    ...(isDev ? [react(), keystatic()] : []),
+  ],
 
   fonts: [
     {
