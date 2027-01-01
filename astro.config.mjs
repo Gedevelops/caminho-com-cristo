@@ -14,7 +14,7 @@ const isDev = process.argv.includes('dev');
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://caminho-com-cristo.ge-develops.workers.dev',
+  site: 'https://caminhocomcristo.blog.br',
   integrations: [
     mdx(),
     sitemap(),
