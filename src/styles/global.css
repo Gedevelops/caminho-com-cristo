@@ -181,3 +181,146 @@ hr {
     clip-path: inset(50%);
     white-space: nowrap;
 }
+
+/*
+ * Direção visual: papel, luz e permanência
+ * Primeira camada visual compartilhada.
+ */
+
+:root {
+    --accent: #7a4b2a;
+    --accent-dark: #51301d;
+    --gold: #b58a45;
+    --gold-soft: #eee3cd;
+    --cream: #f7f2e8;
+    --sky: #e9e1d4;
+    --black: 50, 44, 36;
+    --gray: 112, 101, 88;
+    --gray-light: 233, 226, 214;
+    --gray-dark: 60, 54, 46;
+    --box-shadow:
+        0 2px 8px rgba(75, 58, 42, 0.06),
+        0 12px 28px rgba(75, 58, 42, 0.08);
+}
+
+body {
+    background: var(--cream);
+    background-image: none;
+    color: rgb(60, 54, 46);
+    font-size: 19px;
+    line-height: 1.75;
+}
+
+body::before {
+    height: 4px;
+    background: var(--gold);
+}
+
+main {
+    width: 760px;
+    max-width: calc(100% - 2rem);
+    padding: 4rem 1.25rem 5rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: rgb(50, 44, 36);
+    letter-spacing: -0.015em;
+}
+
+h1 {
+    font-size: clamp(2.35rem, 6vw, 3.25rem);
+    line-height: 1.1;
+}
+
+h2 {
+    font-size: clamp(1.9rem, 4vw, 2.45rem);
+}
+
+h3 {
+    font-size: clamp(1.55rem, 3vw, 1.95rem);
+}
+
+a {
+    color: var(--accent);
+    text-decoration-color: rgba(181, 138, 69, 0.7);
+}
+
+a:hover {
+    color: var(--accent-dark);
+    text-decoration-color: var(--accent-dark);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+.prose h2 {
+    border-bottom: 2px solid var(--gold);
+}
+
+img {
+    border-radius: 8px;
+    box-shadow: var(--box-shadow);
+}
+
+blockquote {
+    border-left-width: 3px;
+    background: rgba(238, 227, 205, 0.6);
+    padding: 1rem 1.25rem;
+    border-radius: 0 4px 4px 0;
+}
+
+hr {
+    border-top: 1px solid var(--gold-soft);
+}
+
+input,
+textarea,
+select {
+    box-sizing: border-box;
+    max-width: 100%;
+    border: 1px solid #cfc2ae;
+    border-radius: 4px;
+    padding: 0.65rem 0.75rem;
+    background: #fffdf9;
+    color: rgb(60, 54, 46);
+}
+
+button {
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+    padding: 0.65rem 1rem;
+    background: var(--accent);
+    color: #fffdf9;
+    font: inherit;
+}
+
+button:hover {
+    background: var(--accent-dark);
+}
+
+@media (max-width: 720px) {
+    body {
+        font-size: 18px;
+    }
+
+    main {
+        max-width: calc(100% - 1rem);
+        padding: 2.5rem 0.75rem 3.5rem;
+    }
+
+    .prose p {
+        margin-bottom: 1.5em;
+    }
+}
